@@ -11,12 +11,13 @@ accepts local-only; see "Run the container locally" at the bottom.
 
 ---
 
-## 0. Live environment
+## 0. Recorded environment (offline)
 
-Deployed and verified (SPA, REST, and the WebSocket cascade all working):
+The public hostname for this environment is offline. On 7 December 2026 it returned HTTP 500, so this document does not link it. The names below are the last recorded Elastic Beanstalk target, not a live demo.
 
-- **URL:** <http://ai-interpreter-workbench.us-east-2.elasticbeanstalk.com>
-- **Region:** us-east-2 · **App:** `interpreter-workbench` · **Env:** `interpreter-workbench-env` (`e-vajwgqm8ig`)
+- **Region:** us-east-2
+- **App:** `interpreter-workbench`
+- **Env:** `interpreter-workbench-env` (`e-vajwgqm8ig`)
 - **Platform:** 64bit Amazon Linux 2023 running Docker, single instance (`t3.small`)
 
 ### Add API keys (enables real interpretation; Realtime needs OpenAI)
