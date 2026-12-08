@@ -46,7 +46,9 @@ jobs:
 
   e2e:
     name: end-to-end (Playwright, mock providers)
-    runs-on: ubuntu-latest
+    # Lockfile Playwright is 1.60.0, which has no Chromium build for Ubuntu 26.04
+    # (the current ubuntu-latest image). 24.04 is the newest image that 1.60 supports.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
 
