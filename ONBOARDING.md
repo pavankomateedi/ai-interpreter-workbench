@@ -14,7 +14,7 @@ Boostlingo engineering take-home. All 8 functional must-haves are built: SPA mic
 
 - **Local repo (standalone, tracks GitHub):** `c:\Pavan\AI Projects\Guantlet\Week4 - Boostlingo\Boostlingo`
 - **GitHub (public):** <https://github.com/pavankomateedi/ai-interpreter-workbench> — `main`, CI green.
-- **Live deploy:** <http://ai-interpreter-workbench.us-east-2.elasticbeanstalk.com> (AWS Elastic Beanstalk).
+- **Deploy:** The Elastic Beanstalk environment recorded in `DEPLOY.md` is offline (HTTP 500 on 7 December 2026). Local `pnpm dev` is the way to run the app.
 - **Iterate loop:** edit → `git commit` → `git push`. Redeploy with the snippet in `DEPLOY.md §0`.
 
 > ⚠️ The local folder is its **own git repo**. It sits inside a separate parent repo at `C:\Pavan\AI Projects` (incidental — our history was isolated out of it via `git subtree split`). Always run git from inside the `Boostlingo` folder.
