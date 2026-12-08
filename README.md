@@ -4,6 +4,10 @@ A browser app that runs two live interpretation architectures side by side and r
 
 With no API keys the server still boots. Cascade sessions run on deterministic mock providers, which is what the unit tests and the Playwright suite use. Realtime mode requires `OPENAI_API_KEY`. Until that key is set, the Realtime control in the UI stays disabled.
 
+![Mock cascade session: language pairs, live transcripts, and per-stage latency](./docs/cascade-mock-demo.gif)
+
+38 second Playwright capture of that mock path. Chromium supplies a synthetic microphone and no API keys are set, so Realtime stays disabled. The clip changes the language pair, starts a session, shows the mock transcript and the latency dashboard, switches the pair again, then stops.
+
 **Demo:** The Elastic Beanstalk environment described in [DEPLOY.md](./DEPLOY.md) is offline. On 7 December 2026 its public URL returned HTTP 500. Use the local setup below.
 
 Built for the Boostlingo assignment in [`docs/assignment.pdf`](./docs/assignment.pdf).
@@ -249,6 +253,7 @@ ai-interpreter-workbench/
 ├── golden-data/baselines.json
 ├── docs/assignment.pdf
 ├── docs/comparison.md
+├── docs/cascade-mock-demo.gif   # 38s mock-session capture, no API keys
 ├── .github/workflows/ci.yml
 ├── .github/workflows/deploy.yml
 ├── Dockerfile
